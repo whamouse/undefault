@@ -1,6 +1,6 @@
-# tetsu_physic（教材のアレな設定）
+# statbox2
 ## 内容
-それぞれのstyファイルの詳しい情報は[wiki](https://github.com/tetsu-osaka-physics/tetsu_physic/wiki)を参照．
+それぞれのstyファイルの詳しい情報は[wiki](https://github.com/tetsu-osaka-physics/statbox2/wiki)を参照．
 * `enumitem_extended.sty`：`enumerate`環境のラベルの種類を増やす．
 * `eqnumber_extended.sty`：`align`環境での数式番号の種類を増やす．
 * `Fcntr.sty`：穴埋めの四角枠を作る．
