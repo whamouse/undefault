@@ -1,4 +1,4 @@
-# Dungeon
+# undefault
 ## 内容
 それぞれのstyファイルの詳しい情報は[wiki](https://github.com/tetsu-osaka-physics/statbox2/wiki)を参照．
 * `enumitem_extended.sty`：`enumerate`環境のラベルの種類を増やす．
